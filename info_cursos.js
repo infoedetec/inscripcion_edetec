@@ -15,14 +15,14 @@
 
 // CONFIGURACIÓN DE CURSOS
 const infoCompletaCursos = {
-    'TORNO CNC PRESENCIAL': {
+    'TORNO CNC PRESENCIAL (NO DISPONIBLE)': {
         precio: 360000,                    // Precio numérico (sin puntos ni comas)
         fechaInicio: '17/09/2026',         // Formato: DD/MM/YYYY
         linkMercadoPago: 'https://mpago.la/1ahRq4p',
         tieneFecha: true                   // true si muestra fecha específica
     },
     
-    'TORNO CNC SEMI PRESENCIAL': {
+    'TORNO CNC SEMI PRESENCIAL (NO DISPONIBLE)': {
         precio: 237000,               // Puede ser número o texto
         fechaInicio: 'Inicio inmediato al acreditar el pago',
         linkMercadoPago: 'http://mpago.la/2xz1PrS',
