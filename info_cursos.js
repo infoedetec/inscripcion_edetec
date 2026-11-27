@@ -38,7 +38,7 @@ const infoCompletaCursos = {
     
     'FRESA CNC PRESENCIAL': {
         precio: 360000,
-        fechaInicio: '29/10/2026',
+        fechaInicio: '25/02/2027',
         linkMercadoPago: 'https://mpago.la/1ahRq4p',
         tieneFecha: true
     },
@@ -59,7 +59,7 @@ const infoCompletaCursos = {
     
     'CAD CAM FRESA Y CENTRO MEC PRESENCIAL': {
         precio: 360000,
-        fechaInicio: '29/10/2026',
+        fechaInicio: '25/02/2027',
         linkMercadoPago: 'https://mpago.la/1ahRq4p',
         tieneFecha: true
     }
