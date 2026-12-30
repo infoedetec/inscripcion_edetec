@@ -17,7 +17,7 @@
 const infoCompletaCursos = {
     'TORNO CNC PRESENCIAL': {
         precio: 360000,                    // Precio numérico (sin puntos ni comas)
-        fechaInicio: '17/09/2026',         // Formato: DD/MM/YYYY
+        fechaInicio: '25/02/2027',         // Formato: DD/MM/YYYY
         linkMercadoPago: 'https://mpago.la/1ahRq4p',
         tieneFecha: true                   // true si muestra fecha específica
     },
